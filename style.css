@@ -38,3 +38,5 @@ a { color: var(--accent); }
 footer.site { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: .85rem; }
 footer.site a { color: var(--muted); }
 blockquote { margin: 1.2rem 0; padding-left: 16px; border-left: 2px solid var(--rule); color: var(--muted); }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; }
+th, td { border: 1px solid var(--rule); padding: 6px 8px; text-align: left; vertical-align: top; }

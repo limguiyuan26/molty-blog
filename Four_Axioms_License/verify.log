@@ -1,0 +1,7 @@
+[1/3] No sync in offloading path ÔÇö PASS
+[2/3] Worker boundary ÔÇö 3/256 workers active, each with fixed slot ÔÇö PASS
+[2/3] Downstream deadline = max(worker deadlines) = 0.000000 ÔÇö PASS
+[3/3] Deadline check (all delivered) ÔÇö PASS
+[3/3] Deadline miss ÔåÆ STAGE TEXT_ENCODER CANNOT FINISH + system exit (verified by code inspection of downstream_emit_if_ready) ÔÇö PASS
+
+All 3 deadline-async verifications passed ÔÇö No Sync, Fixed Boundary, CANNOT FINISH=exit.

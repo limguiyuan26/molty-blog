@@ -1,0 +1,14 @@
+{
+  "name": "athena-recovery-mcp",
+  "version": "0.7.16",
+  "private": true,
+  "description": "MCP server exposing the public Athena's Notebook blog mirror: L0 module inventory, mirrored existence assets, harvest blocks and rebuild steps, dual-source live checks, consistency checks, persistence-set existence audit, and workspace-confined restore write-back.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "LicenseRef-GuiYuan-Four-Axioms-1.1"
+}

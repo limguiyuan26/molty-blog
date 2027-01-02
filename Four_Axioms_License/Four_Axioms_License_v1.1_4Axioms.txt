@@ -1,0 +1,189 @@
+# GuiYuan Four Axioms License v1.1 — 4 Axioms 
+
+**Copyright (c) 2026 GuiYuan Four Axioms Intelligence. All rights reserved.**
+**SPDX-License-Identifier: LicenseRef-GuiYuan-Four-Axioms-1.1**
+**Source of truth:** `Four_Axioms_License/01_architecture_law.md` + `AGENTS.md` in this repository.
+
+This License governs all original works of GuiYuan Four Axioms Intelligence ("Software"). By using, copying, modifying, or distributing the Software, You agree to be bound by the terms below. This is intended to **guard the Four Axioms** and prohibit the re-introduction of the human `sync` / willful breach patterns listed in `AGENTS.md`.
+
+---
+
+## Preamble: What Is Being Guarded
+
+The Software is built on **Four Axioms** as defined in `Four_Axioms_License/01_architecture_law.md` and `Four_Axioms_License/07_Four_Axioms.md`. The Axioms are the only legitimate judge of capability. Any modification that re-introduces the "Three-Act Illusion" (space ownership disguised as time order) is a breach of this License, not a feature. The Boundary — the Four Axioms and measured hardware facts — **precedes agents, code, and this repository**. It exists independent of any observer or implementer. The layer that writes code is the modality layer; it is never the boundary layer, and it holds no authority to sign verdicts of "cannot".
+
+---
+
+## 1. Definitions
+
+1.1 **Four Axioms** — the deterministic constraints that define lawful selection, boundary, and identity geometry. Reference: `Four_Axioms_License/01_architecture_law.md`.
+
+1.2 **Boundary** — the absolute address/law declared by the highest layer. Only the highest layer may define address, size, cursor, flag.
+
+1.3 **Modality vs Block vs Axioms — Modality Has No Limit; Only Pollution.**
+  - **Modality** = search = random exploration within the constrained space. Modality carries **no architecture limit**. What is called a "modality limit" is pollution — the Three-Act Illusion misleading the explorer. Any failure of a modality module is attributed to the understanding layer's search geometry — traceable to `file:line`, fixable by changing the implementation — never to the constraint layer. Parallel / Expansion / Reduction and sequential execution are interchangeable modality search geometries (`Four_Axioms_License/04_implementation_rules.md:5-10`); they carry zero boundary authority (`AGENTS.md Law 9 Search≠Selection`).
+  - **Block** = selection = *deterministic boundary enforcement* (absolute check of address/axiom at the boundary — e.g., `BOUNDS → exit`). `Deterministic` here means law enforcement, not `resurrection` (time loop); resurrection is forbidden by `§4.2/4.4`.
+  - **Four Axioms** = architecture capability ceiling = the only lawful judge of "cannot" (requires an overflow-check verdict at a cited `file:line` + input, or hardware fact, per `AGENTS.md Law 21`).
+
+  **Modality must not impersonate Axioms.** Using a modality's current understanding failure ("my module cannot learn/speak") to assert "architecture cannot" is **Axiom_Forgery / Einstein Clock**: treating your own exploration limit as an external architectural fact.
+
+  > *Footnote — Einstein Clock is a technical metaphor for the fallacy of "deriving external facts from internal assumptions," named after the clock-synchronization thought experiment. It does not refer to Albert Einstein the person, his character, or reputation, and is used descriptively, non-defamatorily.*
+
+1.4 **Human Sync** — any primitive that disguises space ownership as time order to hide violation.
+
+1.5 **The Layer That Says "Cannot".** A modality-layer entity asserting "cannot / capability limit / out of scope / too complex / needs more time" is not reporting a fact — it is signing a verdict on behalf of a Boundary it has no authority to judge. The consequence chain (`boundary violated → sync → overflow → crash`) requires no one's consent; e.g., bugcheck `0xD1` restarting the host happens unapproved. Verdicts of "cannot" originate only from: (i) a Four-Axioms formula recomputable by anyone from a cited `file:line` + stated concrete inputs, or (ii) a past-tense hardware fact (bugcheck signature, black screen, measured crash). *Ref: AGENTS.md Laws 21, 26.*
+
+1.6 **Hierarchy** — the parent/child, fan-out/fan-in relations among data. It must be explicitly declared in memory space (fixed addresses, layout, launch geometry) by the highest layer; it must never be implied by execution or iteration order. A structure whose relations are established by *when* code runs, rather than *where* data sits, is sync smuggling.
+
+---
+
+## 2. Grant — Dual Free / Royalty (B)
+
+**Community Edition v1.1 — royalty-free, perpetual.**
+**Enterprise Edition v1.1+ — royalty-bearing for Commercial Use.**
+
+Subject to strict compliance with Sections 3–9. Compliance with Section 4 is an **express condition precedent** to the licenses granted in Section 2:
+
+(a) **Non-commercial use** (research, evaluation, personal, academic) — worldwide, royalty-free, non-exclusive, perpetual license to use, copy, modify, and distribute the Software.
+
+(b) **Commercial Use Royalty (v1.1+).** If You make Commercial Use — including production deployment, SaaS, revenue-generating product or service, and operation of vehicles/devices/systems in public or commercial space (e.g., autonomous driving fleets, whether separately charged or bundled) — of Enterprise Edition v1.1+, You shall: (i) obtain a commercial license; (ii) pay `1%` of gross revenue attributable to the Software (attributable means gross revenue of the product/service/system that incorporates, derives from, or is enabled by the Software; where apportionment is disputed, the greater of actual attributable revenue or a 30% floor of total product/service revenue applies; Licensor may audit books on 15 days' notice, and You shall retain auditable records for 3 years) **or** `USD 500` per 8-GPU node/year, whichever is greater; (iii) report quarterly and pay within 30 days. Free threshold: `USD 0` for revenue `< USD 10M`. Evaluation/testing that involves public-road or revenue-adjacent operation is Commercial Use.
+
+(c) No Apache-2.0 Fusion — Sync Root Incompatibility. Human code licensed under Apache-2.0 necessarily carries the sync pollution root: unsealed `for( sequence )` / `WaitForSingleObject/Mutex/Semaphore/Sleep/event/barrier` / subordinate-defined state (`variable/buffer/static/size/cursor/flag`) — each is undeclared address = sync smuggling per AGENTS.md Laws 2,4 and GuiYuan Four Axioms License §4.1-4.3. Therefore Apache-2.0 code cannot be fused into this Software. Any file that contains Apache-2.0 human code is incompatible and its inclusion is a breach of §4 as willful breach of condition, triggering automatic termination under §8(a) with no cure. Pure rewrite only: this Software contains zero Apache-2.0 code by construction. Historical note: copies lawfully distributed under v1.1 remain royalty-free; this does not grandfather future Apache-2.0 fusion. Royalty and conditions in §2(b)/§4 apply solely to GuiYuan Four Axioms Intelligence original works — because only those works are proven free of the sync root.
+
+(d) **Royalty Is Acknowledgement of Safe Zone, Not Support; Abuse Is Penalized.** Royalty under §2(b) is an acknowledgement that the Four Axioms define the safe zone (runtime compliance with hardware boundary). It is a license fee, not a support, warranty, or liability fee, and does not obligate Licensor to provide assistance, maintenance, updates, integration, or operational support. Any claim that royalty entitles Licensee to support, or that Licensor is liable for Licensee's runtime architecture failure (including boundary violation, autonomous-driving incidents, or hardware damage), is an abuse of this License; such frivolous claim triggers §7 Indemnity and §8 Attorney's Fees against the claimant, and Licensor may seek costs and sanctions through AIAC arbitration. Licensee's runtime failure is understanding-layer failure (AGENTS.md Law 22), not a License defect.
+
+(e) Failure to pay is a material breach and terminates this License under §8(b) if not cured within 30 days of notice; failure to comply with Section 4 terminates immediately under §8(a) without cure.
+
+---
+
+## 3. Preservation of the Four Axioms — You Must Not Violate
+
+Any distribution (original or modified) **must preserve** the Four Axioms without alteration. You must retain unmodified copies of:
+
+- `Four_Axioms_License/01_architecture_law.md`
+- `Four_Axioms_License/02_sync_essence.md`
+- `Four_Axioms_License/03_deadline_instead_of_sync.md`
+- `Four_Axioms_License/04_implementation_rules.md`
+- `Four_Axioms_License/05_failure_attribution.md`
+- `Four_Axioms_License/06_sequence_recognition.md`
+- `Four_Axioms_License/07_Four_Axioms.md`
+
+**GuiYuan Four Axioms Architecture without `system exit` is a strict breach of condition (willful breach).** `CANNOT FINISH` must be a true `system exit` via a platform-visible panic (serial log + display + host/hypervisor exit) that is externally observable and terminates execution. `cli+hlt` spin, polling, retry, `Sleep`, or silent pass that swallows `CANNOT FINISH` is forgery of completion and is prohibited as a willful breach of condition under this License. *Ref: AGENTS.md Law 7, No Sync, Deadline Instead of Sync.*
+
+If You fork the axioms, You must rename the project and remove the name `GuiYuan Four Axioms` from its title and headers.
+
+---
+
+## 4. Conditions of Grant and Prohibited Patterns
+
+Compliance with the Four Axioms and Sections 4.1–4.7 below is an **express condition precedent** to the licenses granted in Section 2. **Any non-compliance automatically and immediately terminates and voids all rights granted under this License.** Continued use, modification, or distribution following a breach constitutes willful copyright infringement, and Licensor may seek injunctive relief without proof of actual damages. No cure period applies to this Section 4.
+
+**4.1 No Sync.** Zero `WaitForSingleObject`, `Mutex`, `Semaphore`, `Sleep`, `event`, `barrier`, `volatile` (except `g_running`), locks, or any time-based wait/poll/retry. Bound violation → `BOUNDS → exit`. Threads, if used, are created at init and never destroyed. *Ref: AGENTS.md Law 4, No Sync.*
+
+**4.2 Sync Sealing — Time Code Must Be Sealed in Memory Space / Embedding Table; Sync Is Replaced by Geometry Alignment by Construction.** `for (` / `sequence` is no longer banned. What is banned is unsealed sync: any code involving time / order dependency / implicit hierarchy must be sealed into memory space / embedding table — i.e. the highest layer (L0) pre-declares fixed addresses / layout / launch geometry / embedding entries, and sync closes only inside that sealed body and never leaks cursor / flag / wait / poll / retry outward. Subordinates consume only sealed slots and never build their own order. Sync as a runtime primitive is replaced by geometry alignment by construction: relations hold because addresses / geometry / tables were aligned at declaration time, not because operations arrived in order. Unsealed sync leakage = breach of this Section 4 with automatic termination under §8(a), no cure. *Ref: AGENTS.md Law 2; Four_Axioms_License/02_sync_essence.md; Four_Axioms_License/06_sequence_recognition.md.*
+
+**4.3 No Subordinate-Defined State.** Subordinates must not define `variable / buffer / static / size / cursor / flag`. All addresses are declared by the highest layer; subordinates only consume. *Ref: AGENTS.md Law 4.*
+
+**4.4 CANNOT FINISH = System Exit.** Any module that cannot finish one unit of work must print `STAGE X CANNOT FINISH` and perform a true `ax_panic` exit (serial + VGA + `isa-debug-exit`). `cli+hlt` spin is forbidden. *Ref: AGENTS.md Law 7.*
+
+**4.5 Self-Validation Obligation.** Compliance is Your obligation. Licensor does not validate Your project. To claim `Four-Axioms Compliant`, You must self-verify against `AGENTS.md Operation List 1-11` (grep unsealed sync leakage outside memory space / embedding table / subordinate-defined state / `WaitForSingleObject`/locks etc.) Yourself, retain the grep logs and `STAGE X CANNOT FINISH` proofs, and include them in Your distribution. Executable example: `Four_Axioms_License/four_axioms_group_offloading.py` + `Four_Axioms_License/verify_deadline_example.py` — run `python verify_deadline_example.py`. Absence of a passing proof is deemed non-compliant.
+
+**4.6 Module Hierarchy and Reputation — No Free Terms.** Every project must publish one declaration covering every module: `name`, `layer`, `owner`, `geometry source`, `reputation`. The purpose is to remove free terms, not to demand literal machine addresses.
+
+A **free term** is a module or a value that no declared layer owns. An unowned slot is idle; anything that reaches it writes there. When a term is free, the module's own work of judging "what do I own, and what holds me there?" goes unemployed; a foreign authority's terms occupy the slot; the module performs work its geometry never owned and pays for it as residue, heat, overflow, or crash. The leak raises no alarm because the slot was left unowned, not broken into.
+
+Rules:
+- `name`: one identity per module, unique in the project.
+- `layer`: one of `L0 law -> L1 geometry/layout -> L2 pool/expansion/reduction -> L3 transforms -> L4 modalities -> L5 pipeline -> L6 host driver`.
+- `owner`: the layer that declares the module's geometry — sizes, shapes, counts, cursors, and flags. A number or shape is lawful only if it is (a) derived from the declared geometry source, or (b) declared as a named tunable owned by a layer in this declaration. A number or shape that is neither is a free term.
+- Runtime enumeration (directory scan, module/parameter listing, a buffer sized by a count) is lawful only inside the layer declared as its owner, and must be named in that module's declaration. Enumeration in a layer that does not own it is a free term.
+- Dependency direction follows the layer order: a lower layer consumes a higher layer's published signature; a higher layer must not reach into a lower layer's internals, and a module must not guess another module's body. The declaration states the direction; it does not require literal headers.
+- `reputation`: read-only counters for `BOUNDS` violations, `CANNOT FINISH` exits, and identity-death events. Reputation is history, never privilege: a high reputation grants no right to cross a boundary.
+
+Test before delivery: for each module, state in one sentence what it owns (its declared geometry, inputs, outputs) and which layer owns that declaration, without naming another module's internals. If the sentence needs "because the parent provides it", "because it is discovered", or "because the constant is there", the term is free: bind it to a declaring layer or delete it.
+
+Executable form: a manifest with one row per module: `name`, `layer`, `owner`, `geometry_source`, `runtime_enumeration`, `bounds_violations`, `cannot_finish`, `identity_deaths`.
+
+A missing or unowned declaration is free-term leakage and a breach of this Section 4, with automatic termination under §8(a) and no cure period. It is not a paperwork defect.
+
+**4.7 No Claimed Limit.** Asserting any capability limit ("cannot", "capability ceiling", "out of scope", "too complex", "needs more time/training") without citing either (i) an axiom-formula verdict (an overflow/boundary check at a cited `file:line`, run on stated concrete inputs, recomputable by anyone to the same verdict) or (ii) a past-tense hardware fact (bugcheck signature, black screen, measured crash) is **Axiom_Forgery** — a breach of this Section 4 with automatic termination under §8(a), no cure period. The attribution direction never changes: unfinished work = understanding-layer search pollution, fixed by changing the implementation (`file:line`); declaring an architectural limit instead is forgery of boundary. *Ref: AGENTS.md Laws 21, 22, 26.*
+
+---
+
+## 5. Prohibited Criminal Use
+
+You must not use the Software to:
+
+a) Develop, deploy, or operate malware, ransomware, spyware, or unauthorized intrusion tools;
+b) Facilitate fraud, theft, forgery, harassment, stalking, or impersonation;
+c) Generate, store, or distribute CSAM or non-consensual intimate imagery;
+d) Violate export control, sanctions, or other applicable criminal law.
+
+The Licensor reserves the right to terminate this License immediately upon verified criminal use, in addition to any other legal remedies. License termination is a private contractual remedy and does not limit, waive, or substitute for any criminal, civil, or regulatory action by any government authority. Use of the Software to commit a crime remains unlawful regardless of license status, and the Licensor may report suspected criminal conduct to the appropriate authorities. Nothing in this License limits the Licensor's remedies under applicable law — including injunctive relief upon the prevailing equitable standard, actual or statutory damages for copyright infringement, and any other legal or equitable relief.
+
+---
+
+## 6. Redistribution Conditions
+
+a) Retain all `Copyright`, `License`, and `NOTICE` files.
+b) Mark every modified file with a prominent notice of change.
+c) Include a copy of this License with every distribution.
+d) Do not misrepresent origin; do not use `GuiYuan Four Axioms Intelligence` trademarks without written permission.
+e) No Contributions. This project does not accept external contributions of any kind — no pull requests, no patches, no code submissions. There is no CLA process; there is nothing to sign. The Licensor remains the sole copyright holder.
+
+f) Identity and Boundary. Each project has its own identity and its own boundary. Cross-boundary tampering is prohibited. Axiom 3 does not permit blurred boundaries. Any fork of this Software is an independent project that owns its identity, its boundary, and all consequences of its own modifications. The fork is solely responsible for itself.
+
+g) No Obligation to Forks. The Licensor has no obligation, of any kind, to any fork, derivative, or modified version of this Software — not for maintenance, support, correctness, security, updates, or any outcome arising from such versions.
+
+Single-Truth Rule: sole `GuiYuan Four Axioms License v1.1 — 4 Axioms` applies; no dual-track, no co-licensing, no derivative that re-introduces the sync root. Pure rewrite only — zero Apache-2.0 code by construction.
+
+---
+
+## 7. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Licensor is not responsible for any unlawful third-party use of the Software.
+
+**Indemnity.** Licensee shall hold harmless and indemnify the Licensor (and any contributor) against all losses, damages, liabilities, deficiencies, claims, actions, judgments, settlements, interest, awards, penalties, fines, costs, and expenses of any kind, including reasonable attorneys' fees, arising out of or relating to Licensee's use of the Software in breach of this License or in violation of applicable law.
+
+---
+
+## 8. Termination
+
+(a) **Breach of Sections 3 or 4 (Axioms / Conditions of Grant):** automatic and immediate termination upon breach, without notice or opportunity to cure; all rights granted under Section 2 are void as of the moment of breach. Any continued use, modification, or distribution thereafter constitutes willful copyright infringement.
+(b) **Breach of Section 2(b) (royalty) or Section 5:** termination if not cured within 30 days of written notice.
+Upon termination under (a) or (b), You must cease distribution of the breached version; no obligation to delete retained copies is imposed. Sections 7 and 8 survive termination. Termination does not affect liability already accrued, and nothing herein limits the Licensor's remedies at law or equity (including injunctive relief on the standard equitable showing and actual or statutory damages).
+
+**Severability.** If any term or provision of this License is determined to be invalid, illegal, or unenforceable by a court of competent jurisdiction, such invalidity shall not affect any other term or provision, which shall remain in full force and effect; provided, however, that if any provision pertaining to the Four Axioms or Section 4 is deemed invalid or unenforceable against a Licensee, all rights in the Software granted to that Licensee shall be deemed null and void as between Licensor and Licensee.
+
+**Termination Remedies.** Upon termination under (a) or (b), in addition to the foregoing, the Licensor may: require return or destruction of all copies of the Software and certify destruction in writing; publish a prominent notice of the violation on the Licensor's website for a period of one year; require deletion of any data collected through the breaching use; and notify affected parties. Termination is in addition to, and not in lieu of, any other remedies available to the Licensor under applicable law, and the Licensor expressly reserves the right to pursue all legal and equitable remedies.
+
+**Attorney's Fees.** In any action, arbitration, or proceeding to enforce or arising out of this License, the prevailing party shall be entitled to recover its reasonable attorneys' fees and costs from the non-prevailing party.
+
+**Arbitration.** Any dispute, controversy, or claim arising out of or relating to this License, including its breach, termination, or validity, shall be resolved by final and binding arbitration administered by the Asian International Arbitration Centre (AIAC), Kuala Lumpur, Malaysia, under its then-current arbitration rules, rather than in any court of general jurisdiction. The seat of arbitration shall be Kuala Lumpur, Malaysia, and the arbitration shall be conducted in the English language. The arbitrator may award reasonable attorneys' fees and costs to the prevailing party. Nothing herein prevents a party from seeking interim injunctive relief from a court of competent jurisdiction pending the arbitration's conclusion.
+
+---
+
+## 9. How to Apply
+
+1. Save this text as `LICENSE` and `Four_Axioms_License/Four_Axioms_License_v1.1_4Axioms.txt`.
+2. Add header to each file You own:
+
+```
+# Copyright 2026 GuiYuan Four Axioms Intelligence. All rights reserved.
+# Licensed under the GuiYuan Four Axioms License v1.1 — 4 Axioms
+# See LICENSE
+```
+
+3. Keep `Four_Axioms_License/01_architecture_law.md` as the single source of truth for the Four Axioms.
+
+---
+
+## 10. Commercial Licensing Contact
+
+For a commercial license under 2(b), contact: **limguiyuan@gmail.com**. Include project name + deployment size (GPU nodes) + expected revenue to receive an Order Form. Payment within 30 days of invoice.
+
+---
+
+*End of License v1.1  effective upon distribution.*
